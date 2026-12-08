@@ -16,7 +16,13 @@ photo banners and restrained motion, designed in Figma) sits on a versioned Fast
 
 ## Live Demo
 - **Web app:** https://placement-analytics-production.up.railway.app/
-- Choose **Placement officer**, **Department coordinator**, or **Student** on the sign-in card to explore with the simulated dataset (admin sign-in remains key-protected).
+- Sign in with any of the simulated demo roles below (admin access is intentionally omitted from public docs):
+
+| Role | Access key |
+|---|---|
+| Placement officer (`analyst`) | `pa_1RNffJWAP1xhsuolcqBET7K3hNAQnhR5` |
+| Department coordinator (`viewer`) | `pa_LQziqoXiZelXCftG08s4Q5DwDdyIVsDA` |
+| Student (`student`) | `pa_3-3G2CUXvu_oxPuz1STSRYLNoe9fOX_a` |
 
 ## Quick start (Python 3.11+, Node 20+)
 ```
