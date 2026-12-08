@@ -1,0 +1,5 @@
+# Optional Streamlit analyst view (dashboard/). Includes the core requirements.
+-r requirements.txt
+streamlit==1.68.0
+altair==6.2.2
+pillow==13.0.0  # pulled in by Streamlit; >=13 fixes 42 known advisories in 12.x (pip-audit, 2026-12-08)

@@ -1,0 +1,7 @@
+* text=auto
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.webp binary
+*.png binary
+*.woff2 binary
+*.db binary

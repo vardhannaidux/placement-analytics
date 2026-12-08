@@ -1,0 +1,31 @@
+# Usage: python scripts/seed.py once locally (creates .env with demo keys), then: docker compose up --build
+# Web app + API: http://127.0.0.1:8800   (optional Streamlit analyst view: docker compose --profile streamlit up)
+services:
+  api:
+    build: .
+    env_file: .env
+    environment:
+      PA_DB_PATH: /app/var/placement.db
+    volumes:
+      - dbdata:/app/var
+    ports:
+      - "127.0.0.1:8800:8800"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8800/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+  dashboard:
+    profiles: ["streamlit"]
+    build: .
+    env_file: .env
+    environment:
+      PA_API_URL: http://api:8800
+    command: ["streamlit", "run", "dashboard/streamlit_app.py", "--server.port", "8510", "--server.address", "0.0.0.0", "--server.headless", "true"]
+    ports:
+      - "127.0.0.1:8510:8510"
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  dbdata:

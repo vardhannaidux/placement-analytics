@@ -1,0 +1,765 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\Placement Analytics\\frontend\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\Placement Analytics\\frontend\\playwright.config.ts",
+    "rootDir": "D:/Placement Analytics/frontend/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Placement Analytics/.cache/e2e/results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/Placement Analytics/frontend/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\Placement Analytics\\.cache\\e2e\\results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "D:\\Placement Analytics\\frontend\\e2e",
+        "snapshotDir": "D:\\Placement Analytics\\frontend\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8810",
+          "channel": "msedge",
+          "headless": true,
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../docs/results/e2e.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": {
+      "command": "python ../scripts/e2e_server.py",
+      "url": "http://127.0.0.1:8810/health",
+      "reuseExistingServer": false,
+      "timeout": 60000,
+      "env": {
+        "PA_E2E_PORT": "8810"
+      }
+    }
+  },
+  "suites": [
+    {
+      "title": "a11y.spec.ts",
+      "file": "a11y.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "accessibility scan (WCAG 2.1 AA), light theme",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 48951,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\Placement Analytics\\frontend\\e2e\\a11y.spec.ts",
+                        "column": 17,
+                        "line": 26
+                      },
+                      "message": "Error: browserContext.newPage: Target page, context or browser has been closed\n Please check out https://github.com/dequelabs/axe-core-npm/blob/develop/packages/playwright/error-handling.md\n\n  24 |       await page.goto(p.path)\n  25 |       await settled(page)\n> 26 |       const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze()\n     |                 ^\n  27 |       r.violations.forEach((v) => rows.push({ theme, page: p.path, id: v.id, impact: v.impact ?? '', nodes: v.nodes.length, help: v.help, examples: ex(v) }))\n  28 |     }\n  29 |     const out = path.resolve(import.meta.dirname, `../../docs/results/a11y-${theme}.json`)\n    at AxeBuilder.analyze (D:\\Placement Analytics\\frontend\\node_modules\\@axe-core\\playwright\\dist\\index.mjs:236:13)\n    at D:\\Placement Analytics\\frontend\\e2e\\a11y.spec.ts:26:17\n[cause]: Error: browserContext.newPage: Target page, context or browser has been closed\n    at AxeBuilder.finishRun (D:\\Placement Analytics\\frontend\\node_modules\\@axe-core\\playwright\\dist\\index.mjs:333:37)\n    at AxeBuilder.analyze (D:\\Placement Analytics\\frontend\\node_modules\\@axe-core\\playwright\\dist\\index.mjs:234:25)\n    at D:\\Placement Analytics\\frontend\\e2e\\a11y.spec.ts:26:17"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T07:59:23.415Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\a11y-accessibility-scan-WCAG-2-1-AA-light-theme\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\a11y-accessibility-scan-WCAG-2-1-AA-light-theme\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "aa3ad05f8c0e05077efb-d545db90b2679712181a",
+          "file": "a11y.spec.ts",
+          "line": 13,
+          "column": 3
+        },
+        {
+          "title": "accessibility scan (WCAG 2.1 AA), dark theme",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 27485,
+                  "error": {
+                    "message": "Error: [\n  {\n    \"theme\": \"dark\",\n    \"page\": \"/\",\n    \"id\": \"scrollable-region-focusable\",\n    \"impact\": \"serious\",\n    \"nodes\": 1,\n    \"help\": \"Scrollable region must have keyboard access\",\n    \"examples\": [\n      \".marquee-track :: Element should have focusable content   Element should be focusable\"\n    ]\n  }\n]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 13\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"examples\": Array [\u001b[39m\n\u001b[31m+       \".marquee-track :: Element should have focusable content   Element should be focusable\",\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+     \"help\": \"Scrollable region must have keyboard access\",\u001b[39m\n\u001b[31m+     \"id\": \"scrollable-region-focusable\",\u001b[39m\n\u001b[31m+     \"impact\": \"serious\",\u001b[39m\n\u001b[31m+     \"nodes\": 1,\u001b[39m\n\u001b[31m+     \"page\": \"/\",\u001b[39m\n\u001b[31m+     \"theme\": \"dark\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                    "stack": "Error: [\n  {\n    \"theme\": \"dark\",\n    \"page\": \"/\",\n    \"id\": \"scrollable-region-focusable\",\n    \"impact\": \"serious\",\n    \"nodes\": 1,\n    \"help\": \"Scrollable region must have keyboard access\",\n    \"examples\": [\n      \".marquee-track :: Element should have focusable content   Element should be focusable\"\n    ]\n  }\n]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 13\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"examples\": Array [\u001b[39m\n\u001b[31m+       \".marquee-track :: Element should have focusable content   Element should be focusable\",\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+     \"help\": \"Scrollable region must have keyboard access\",\u001b[39m\n\u001b[31m+     \"id\": \"scrollable-region-focusable\",\u001b[39m\n\u001b[31m+     \"impact\": \"serious\",\u001b[39m\n\u001b[31m+     \"nodes\": 1,\u001b[39m\n\u001b[31m+     \"page\": \"/\",\u001b[39m\n\u001b[31m+     \"theme\": \"dark\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at D:\\Placement Analytics\\frontend\\e2e\\a11y.spec.ts:32:57",
+                    "location": {
+                      "file": "D:\\Placement Analytics\\frontend\\e2e\\a11y.spec.ts",
+                      "column": 57,
+                      "line": 32
+                    },
+                    "snippet": " \u001b[90m 30 |\u001b[39m     fs\u001b[33m.\u001b[39mwriteFileSync(out\u001b[33m,\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(rows\u001b[33m.\u001b[39mfilter((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39mtheme \u001b[33m===\u001b[39m theme)\u001b[33m,\u001b[39m \u001b[36mnull\u001b[39m\u001b[33m,\u001b[39m \u001b[35m2\u001b[39m))\n \u001b[90m 31 |\u001b[39m     \u001b[36mconst\u001b[39m blocking \u001b[33m=\u001b[39m rows\u001b[33m.\u001b[39mfilter((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39mtheme \u001b[33m===\u001b[39m theme \u001b[33m&&\u001b[39m (r\u001b[33m.\u001b[39mimpact \u001b[33m===\u001b[39m \u001b[32m'serious'\u001b[39m \u001b[33m||\u001b[39m r\u001b[33m.\u001b[39mimpact \u001b[33m===\u001b[39m \u001b[32m'critical'\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m     expect(blocking\u001b[33m,\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(blocking\u001b[33m,\u001b[39m \u001b[36mnull\u001b[39m\u001b[33m,\u001b[39m \u001b[35m2\u001b[39m))\u001b[33m.\u001b[39mtoEqual([])\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m   })\n \u001b[90m 34 |\u001b[39m }\n \u001b[90m 35 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Placement Analytics\\frontend\\e2e\\a11y.spec.ts",
+                        "column": 57,
+                        "line": 32
+                      },
+                      "message": "Error: [\n  {\n    \"theme\": \"dark\",\n    \"page\": \"/\",\n    \"id\": \"scrollable-region-focusable\",\n    \"impact\": \"serious\",\n    \"nodes\": 1,\n    \"help\": \"Scrollable region must have keyboard access\",\n    \"examples\": [\n      \".marquee-track :: Element should have focusable content   Element should be focusable\"\n    ]\n  }\n]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 13\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"examples\": Array [\u001b[39m\n\u001b[31m+       \".marquee-track :: Element should have focusable content   Element should be focusable\",\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+     \"help\": \"Scrollable region must have keyboard access\",\u001b[39m\n\u001b[31m+     \"id\": \"scrollable-region-focusable\",\u001b[39m\n\u001b[31m+     \"impact\": \"serious\",\u001b[39m\n\u001b[31m+     \"nodes\": 1,\u001b[39m\n\u001b[31m+     \"page\": \"/\",\u001b[39m\n\u001b[31m+     \"theme\": \"dark\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  30 |     fs.writeFileSync(out, JSON.stringify(rows.filter((r) => r.theme === theme), null, 2))\n  31 |     const blocking = rows.filter((r) => r.theme === theme && (r.impact === 'serious' || r.impact === 'critical'))\n> 32 |     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([])\n     |                                                         ^\n  33 |   })\n  34 | }\n  35 |\n    at D:\\Placement Analytics\\frontend\\e2e\\a11y.spec.ts:32:57"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T08:00:15.755Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\a11y-accessibility-scan-WCAG-2-1-AA-dark-theme\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\a11y-accessibility-scan-WCAG-2-1-AA-dark-theme\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Placement Analytics\\frontend\\e2e\\a11y.spec.ts",
+                    "column": 57,
+                    "line": 32
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "aa3ad05f8c0e05077efb-fe4e959189cea32c0e3c",
+          "file": "a11y.spec.ts",
+          "line": 13,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "journeys.spec.ts",
+      "file": "journeys.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "wrong access key is refused with a readable message",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3555,
+                  "error": {
+                    "message": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Sign in' }) resolved to 3 elements:\n    1) <button type=\"button\" class=\"btn sm lp-nav-cta\">Sign in</button> aka getByRole('banner').getByRole('button', { name: 'Sign in' })\n    2) <button class=\"btn primary\">Sign in</button> aka locator('#signin').getByRole('button', { name: 'Sign in' })\n    3) <button type=\"button\" data-cursor=\"Go\" class=\"btn primary lg\">…</button> aka getByRole('button', { name: 'Sign in to the dashboard' })\n\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Sign in' })\u001b[22m\n",
+                    "stack": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Sign in' }) resolved to 3 elements:\n    1) <button type=\"button\" class=\"btn sm lp-nav-cta\">Sign in</button> aka getByRole('banner').getByRole('button', { name: 'Sign in' })\n    2) <button class=\"btn primary\">Sign in</button> aka locator('#signin').getByRole('button', { name: 'Sign in' })\n    3) <button type=\"button\" data-cursor=\"Go\" class=\"btn primary lg\">…</button> aka getByRole('button', { name: 'Sign in to the dashboard' })\n\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Sign in' })\u001b[22m\n\n    at D:\\Placement Analytics\\frontend\\e2e\\journeys.spec.ts:10:55",
+                    "location": {
+                      "file": "D:\\Placement Analytics\\frontend\\e2e\\journeys.spec.ts",
+                      "column": 55,
+                      "line": 10
+                    },
+                    "snippet": " \u001b[90m  8 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\n \u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'pa_…'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'not-a-real-key'\u001b[39m)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign in'\u001b[39m })\u001b[33m.\u001b[39mclick()\n \u001b[90m    |\u001b[39m                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'That key was not recognised'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'navigation'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Main'\u001b[39m }))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\n \u001b[90m 13 |\u001b[39m })"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Placement Analytics\\frontend\\e2e\\journeys.spec.ts",
+                        "column": 55,
+                        "line": 10
+                      },
+                      "message": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Sign in' }) resolved to 3 elements:\n    1) <button type=\"button\" class=\"btn sm lp-nav-cta\">Sign in</button> aka getByRole('banner').getByRole('button', { name: 'Sign in' })\n    2) <button class=\"btn primary\">Sign in</button> aka locator('#signin').getByRole('button', { name: 'Sign in' })\n    3) <button type=\"button\" data-cursor=\"Go\" class=\"btn primary lg\">…</button> aka getByRole('button', { name: 'Sign in to the dashboard' })\n\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Sign in' })\u001b[22m\n\n\n   8 |   await page.goto('/')\n   9 |   await page.getByPlaceholder('pa_…').fill('not-a-real-key')\n> 10 |   await page.getByRole('button', { name: 'Sign in' }).click()\n     |                                                       ^\n  11 |   await expect(page.getByText('That key was not recognised')).toBeVisible()\n  12 |   await expect(page.getByRole('navigation', { name: 'Main' })).toHaveCount(0)\n  13 | })\n    at D:\\Placement Analytics\\frontend\\e2e\\journeys.spec.ts:10:55"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T08:00:46.294Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-wrong-access-key-is-refused-with-a-readable-message\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-wrong-access-key-is-refused-with-a-readable-message\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Placement Analytics\\frontend\\e2e\\journeys.spec.ts",
+                    "column": 55,
+                    "line": 10
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "aa09586c1d16412a1f00-e1ec4d8be561222a5ea7",
+          "file": "journeys.spec.ts",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "reviewer sees aggregates only; student-level pages are hidden and blocked",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 46535,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\Placement Analytics\\frontend\\e2e\\helpers.ts",
+                        "column": 14,
+                        "line": 40
+                      },
+                      "message": "Error: page.waitForFunction: Test timeout of 45000ms exceeded.\n\n   at helpers.ts:40\n\n  38 | /** Entrance fades must finish, otherwise axe measures colours half-transparent. */\n  39 | export async function animationsDone(page: Page) {\n> 40 |   await page.waitForFunction(() => document.getAnimations()\n     |              ^\n  41 |     .every((a) => a.playState !== 'running' || a.effect?.getTiming().iterations === Infinity))\n  42 | }\n  43 |\n    at animationsDone (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:40:14)\n    at settled (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:35:9)\n    at D:\\Placement Analytics\\frontend\\e2e\\journeys.spec.ts:18:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T08:00:51.666Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-reviewer-sees-agg-a8527-ages-are-hidden-and-blocked\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-reviewer-sees-agg-a8527-ages-are-hidden-and-blocked\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "aa09586c1d16412a1f00-bd71058db82cf16045af",
+          "file": "journeys.spec.ts",
+          "line": 15,
+          "column": 1
+        },
+        {
+          "title": "every page renders without errors for the administrator",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 49529,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\Placement Analytics\\frontend\\e2e\\helpers.ts",
+                        "column": 14,
+                        "line": 40
+                      },
+                      "message": "Error: page.waitForFunction: Test timeout of 45000ms exceeded.\n\n   at helpers.ts:40\n\n  38 | /** Entrance fades must finish, otherwise axe measures colours half-transparent. */\n  39 | export async function animationsDone(page: Page) {\n> 40 |   await page.waitForFunction(() => document.getAnimations()\n     |              ^\n  41 |     .every((a) => a.playState !== 'running' || a.effect?.getTiming().iterations === Infinity))\n  42 | }\n  43 |\n    at animationsDone (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:40:14)\n    at settled (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:35:9)\n    at D:\\Placement Analytics\\frontend\\e2e\\journeys.spec.ts:36:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T08:01:40.666Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-every-page-render-dbbfd-rrors-for-the-administrator\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-every-page-render-dbbfd-rrors-for-the-administrator\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "aa09586c1d16412a1f00-e46435437423903a9e1d",
+          "file": "journeys.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "officer uploads a messy file and sees every defect with its reason",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6237,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T08:02:33.147Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aa09586c1d16412a1f00-f7d3ce77467b45a85234",
+          "file": "journeys.spec.ts",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "officer generates an insight report and it lands in the archive",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 47062,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\Placement Analytics\\frontend\\e2e\\helpers.ts",
+                        "column": 14,
+                        "line": 40
+                      },
+                      "message": "Error: page.waitForFunction: Test timeout of 45000ms exceeded.\n\n   at helpers.ts:40\n\n  38 | /** Entrance fades must finish, otherwise axe measures colours half-transparent. */\n  39 | export async function animationsDone(page: Page) {\n> 40 |   await page.waitForFunction(() => document.getAnimations()\n     |              ^\n  41 |     .every((a) => a.playState !== 'running' || a.effect?.getTiming().iterations === Infinity))\n  42 | }\n  43 |\n    at animationsDone (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:40:14)\n    at settled (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:35:9)\n    at D:\\Placement Analytics\\frontend\\e2e\\journeys.spec.ts:60:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T08:02:39.743Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-officer-generates-54ba5-and-it-lands-in-the-archive\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-officer-generates-54ba5-and-it-lands-in-the-archive\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "aa09586c1d16412a1f00-e6754c4d7ab2719959cd",
+          "file": "journeys.spec.ts",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "Ctrl+K palette jumps to a page; deep links survive a reload",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 49041,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\Placement Analytics\\frontend\\e2e\\helpers.ts",
+                        "column": 14,
+                        "line": 40
+                      },
+                      "message": "Error: page.waitForFunction: Test timeout of 45000ms exceeded.\n\n   at helpers.ts:40\n\n  38 | /** Entrance fades must finish, otherwise axe measures colours half-transparent. */\n  39 | export async function animationsDone(page: Page) {\n> 40 |   await page.waitForFunction(() => document.getAnimations()\n     |              ^\n  41 |     .every((a) => a.playState !== 'running' || a.effect?.getTiming().iterations === Infinity))\n  42 | }\n  43 |\n    at animationsDone (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:40:14)\n    at settled (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:35:9)\n    at D:\\Placement Analytics\\frontend\\e2e\\journeys.spec.ts:72:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T08:03:31.354Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-Ctrl-K-palette-ju-2e736-deep-links-survive-a-reload\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-Ctrl-K-palette-ju-2e736-deep-links-survive-a-reload\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "aa09586c1d16412a1f00-f4696662eeceaa48ab2e",
+          "file": "journeys.spec.ts",
+          "line": 70,
+          "column": 1
+        },
+        {
+          "title": "administrator finds the upload and the report in the audit trail",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 46638,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\Placement Analytics\\frontend\\e2e\\helpers.ts",
+                        "column": 14,
+                        "line": 40
+                      },
+                      "message": "Error: page.waitForFunction: Test timeout of 45000ms exceeded.\n\n   at helpers.ts:40\n\n  38 | /** Entrance fades must finish, otherwise axe measures colours half-transparent. */\n  39 | export async function animationsDone(page: Page) {\n> 40 |   await page.waitForFunction(() => document.getAnimations()\n     |              ^\n  41 |     .every((a) => a.playState !== 'running' || a.effect?.getTiming().iterations === Infinity))\n  42 | }\n  43 |\n    at animationsDone (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:40:14)\n    at settled (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:35:9)\n    at D:\\Placement Analytics\\frontend\\e2e\\journeys.spec.ts:88:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T08:04:24.865Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-administrator-fin-96dd0-e-report-in-the-audit-trail\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-administrator-fin-96dd0-e-report-in-the-audit-trail\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "aa09586c1d16412a1f00-1bf19462a9398d824b67",
+          "file": "journeys.spec.ts",
+          "line": 85,
+          "column": 1
+        },
+        {
+          "title": "theme toggle switches to dark and the choice persists",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4347,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T08:05:13.909Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aa09586c1d16412a1f00-9579c2154db5f431890c",
+          "file": "journeys.spec.ts",
+          "line": 96,
+          "column": 1
+        },
+        {
+          "title": "narrow screen: navigation stays usable",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 46068,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\Placement Analytics\\frontend\\e2e\\helpers.ts",
+                        "column": 14,
+                        "line": 40
+                      },
+                      "message": "Error: page.waitForFunction: Test timeout of 45000ms exceeded.\n\n   at helpers.ts:40\n\n  38 | /** Entrance fades must finish, otherwise axe measures colours half-transparent. */\n  39 | export async function animationsDone(page: Page) {\n> 40 |   await page.waitForFunction(() => document.getAnimations()\n     |              ^\n  41 |     .every((a) => a.playState !== 'running' || a.effect?.getTiming().iterations === Infinity))\n  42 | }\n  43 |\n    at animationsDone (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:40:14)\n    at settled (D:\\Placement Analytics\\frontend\\e2e\\helpers.ts:35:9)\n    at D:\\Placement Analytics\\frontend\\e2e\\journeys.spec.ts:110:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T08:05:18.770Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-narrow-screen-navigation-stays-usable\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\Placement Analytics\\.cache\\e2e\\results\\journeys-narrow-screen-navigation-stays-usable\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "aa09586c1d16412a1f00-09427ac185301a751a86",
+          "file": "journeys.spec.ts",
+          "line": 107,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-08T07:59:15.138Z",
+    "duration": 411267.632,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 9,
+    "flaky": 0
+  }
+}
