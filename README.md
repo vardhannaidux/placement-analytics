@@ -14,6 +14,10 @@ photo banners and restrained motion, designed in Figma) sits on a versioned Fast
 >
 > UI design (Figma): https://www.figma.com/design/liCw6QJ5MWfw1wEfnRhTFe
 
+## Live Demo
+- **Web app:** https://placement-analytics-production.up.railway.app/
+- Choose **Placement officer**, **Department coordinator**, or **Student** on the sign-in card to explore with the simulated dataset (admin sign-in remains key-protected).
+
 ## Quick start (Python 3.11+, Node 20+)
 ```
 pip install -r requirements.txt
